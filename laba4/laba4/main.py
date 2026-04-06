@@ -23,7 +23,7 @@ GY_DIR = OUTPUT_DIR / "gy"
 G_DIR = OUTPUT_DIR / "g"
 BINARY_DIR = OUTPUT_DIR / "binary"
 
-THRESHOLD = 90   # порог бинаризации G, подбирается опытным путём
+THRESHOLD = 60
 
 for folder in [OUTPUT_DIR, INPUT_DIR, GRAY_DIR, GX_DIR, GY_DIR, G_DIR, BINARY_DIR]:
     folder.mkdir(parents=True, exist_ok=True)
